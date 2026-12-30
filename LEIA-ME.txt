@@ -1,0 +1,18 @@
+GAMEHUB MOBILE — Protótipo inicial
+
+O que faz:
+- Pesquisa repositórios públicos do GitHub com foco em jogos.
+- Mostra nome, descrição, linguagem e estrelas.
+- Consulta Releases e apresenta links dos arquivos publicados.
+
+Como testar:
+1. Extraia o ZIP.
+2. Abra index.html em um navegador com internet.
+3. Pesquise um jogo ou use os atalhos de categoria.
+4. Toque em “Ver downloads” para consultar os arquivos de Releases.
+
+Observações:
+- Este é um protótipo web, não um APK/AAB Android ainda.
+- A busca usa a API pública do GitHub e está sujeita aos limites de uso dessa API.
+- O app não instala nem executa arquivos. Verifique a origem antes de baixar e instalar qualquer APK.
+- Próxima etapa: empacotar a interface em um projeto Android e testar em aparelhos.
